@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aiqora24rai.com/sitemap.xml

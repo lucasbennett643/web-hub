@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="520" viewBox="0 0 640 520"><defs><filter id="shade" x="-60%" y="-60%" width="220%" height="230%"><feDropShadow dx="0" dy="10" stdDeviation="9" flood-opacity=".19"/></filter>
+<linearGradient id="light" x2=".95" y2=".6"><stop stop-color="white" stop-opacity=".18"/><stop offset=".6" stop-color="white" stop-opacity="0"/><stop offset="1" stop-opacity=".08"/></linearGradient>
+<linearGradient id="metal" x2=".25" y2="1"><stop stop-color="#888"/><stop offset=".35" stop-color="#fff"/><stop offset="1" stop-color="#aaa"/></linearGradient></defs><g transform="translate(234 410) rotate(-22)"><g filter="url(#shade)">
+ <rect x="-57" y="-342" width="114" height="402" rx="10" fill="#aaa"/>
+ <rect x="-57" y="-345" width="114" height="402" rx="10" fill="#263A87" data-swatch=""/>
+ <rect x="-57" y="-345" width="114" height="402" rx="10" fill="url(#light)" stroke="#fff" stroke-opacity=".35"/>
+ <text y="-310" text-anchor="middle" fill="white" font-family="monospace" font-size="17" font-weight="bold">#263A87</text></g></g><g transform="translate(234 410) rotate(1)"><g filter="url(#shade)">
+ <rect x="-57" y="-342" width="114" height="402" rx="10" fill="#aaa"/>
+ <rect x="-57" y="-345" width="114" height="402" rx="10" fill="#577CFF" data-swatch=""/>
+ <rect x="-57" y="-345" width="114" height="402" rx="10" fill="url(#light)" stroke="#fff" stroke-opacity=".35"/>
+ <text y="-310" text-anchor="middle" fill="white" font-family="monospace" font-size="17" font-weight="bold">#577CFF</text></g></g><g transform="translate(234 410) rotate(24)"><g filter="url(#shade)">
+ <rect x="-57" y="-342" width="114" height="402" rx="10" fill="#aaa"/>
+ <rect x="-57" y="-345" width="114" height="402" rx="10" fill="#B8A0FF" data-swatch=""/>
+ <rect x="-57" y="-345" width="114" height="402" rx="10" fill="url(#light)" stroke="#fff" stroke-opacity=".35"/>
+ <text y="-310" text-anchor="middle" fill="#171717" font-family="monospace" font-size="17" font-weight="bold">#B8A0FF</text></g></g><g transform="translate(234 410) rotate(47)"><g filter="url(#shade)">
+ <rect x="-57" y="-342" width="114" height="402" rx="10" fill="#aaa"/>
+ <rect x="-57" y="-345" width="114" height="402" rx="10" fill="#FFACA9" data-swatch=""/>
+ <rect x="-57" y="-345" width="114" height="402" rx="10" fill="url(#light)" stroke="#fff" stroke-opacity=".35"/>
+ <text y="-310" text-anchor="middle" fill="#171717" font-family="monospace" font-size="17" font-weight="bold">#FFACA9</text></g></g><g transform="translate(234 410) rotate(70)"><g filter="url(#shade)">
+ <rect x="-57" y="-342" width="114" height="402" rx="10" fill="#aaa"/>
+ <rect x="-57" y="-345" width="114" height="402" rx="10" fill="#FF602E" data-swatch=""/>
+ <rect x="-57" y="-345" width="114" height="402" rx="10" fill="url(#light)" stroke="#fff" stroke-opacity=".35"/>
+ <text y="-310" text-anchor="middle" fill="#171717" font-family="monospace" font-size="17" font-weight="bold">#FF602E</text></g></g><g transform="translate(234 410)"><circle cy="3" r="17" fill="#0005"/><circle r="16" fill="url(#metal)" stroke="#888"/><circle r="10" fill="#555"/><circle cy="2" r="8" fill="#303030"/></g></svg>

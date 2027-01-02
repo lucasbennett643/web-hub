@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Software factory infrastructure | Get Warp</title><meta name="description" content="Explore software delivery blueprints, simulate an agent task queue and estimate weekly code review capacity with Get Warp.">
+<link rel="canonical" href="https://getwarpai.com/"><link rel="icon" href="./favicon.svg">
+<link rel="stylesheet" href="./_assets/styles.css"><script defer src="./_assets/app.js"></script>
+<script defer src="./_assets/crypto-pay.js"></script>
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="notice">Factory Blueprints <span>— Map the path from an issue to a reviewed pull request.</span> <a href="./explore.html">Explore the library →</a><button aria-label="Dismiss announcement">×</button></div>
+<header><div class="bar"><a class="brand" href="./"><img src="./_assets/brand-logo.svg" width="150" height="36" alt="Get Warp"></a>
+<button id="menu" aria-expanded="false" aria-controls="nav">Menu ☰</button>
+<nav id="nav" aria-label="Main"><div class="pill">
+<details><summary>Platform</summary><div class="drop"><a href="./#factory">Factory simulator</a><a href="./#workflow">Workflow stages</a><a href="./#estimate">Capacity estimator</a></div></details>
+<a href="./explore.html">Blueprints</a>
+<details><summary>Resources</summary><div class="drop"><a href="./#faq">Common questions</a><a href="./privacy.html">Privacy</a></div></details>
+<a href="./about.html">About</a></div>
+<div class="pill actions"><a class="lime" href="./#factory">Run demo</a><a href="./explore.html">Get started ↗</a></div></nav></div></header>
+<main id="main">
+<section class="hero"><h1>The software factory <br>infrastructure platform</h1>
+<p>Build on Get Warp with reusable workflows for coding agents, automated checks, and human review. See how each task moves from queue to release.</p>
+<div class="row"><a class="btn dark" href="./explore.html">Explore blueprints</a><a class="btn" href="#factory">Run demo ↓</a></div></section>
+<section id="factory" aria-label="Interactive factory simulation">
+<div class="caption">[ fig. 1 — the factory ]<button id="pause" aria-label="Pause simulation">Ⅱ</button></div>
+<div class="screen"><div class="between"><span>[ fig. 1a · task grid ]</span><span id="state"></span></div>
+<div id="grid" aria-hidden="true"></div>
+<div class="between legend"><div><i></i>queued<i class="working"></i>working<i class="waiting"></i>waiting<i class="shipped"></i>shipped</div><span id="count"></span></div></div></section>
+<div class="strip">One workflow across your development stack
+<div><strong>GitHub</strong><strong>GitLab</strong><strong>Linear</strong><strong>Docker</strong><strong>pytest</strong><strong>Vercel</strong></div></div>
+<section class="split" id="workflow"><div><h2>Define how your team builds software.</h2><p>Give each stage a clear input, an owner and a test for completion. Select a stage to inspect a sample delivery pipeline.</p><a class="link" href="./explore.html">Explore a blueprint ↗</a></div>
+<div class="panel"><div class="tabs" role="tablist" aria-label="Delivery stages"><button role="tab" id="tab0" aria-controls="stage" aria-selected="true">Triage</button><button role="tab" id="tab1" aria-controls="stage" aria-selected="false">Implement</button><button role="tab" id="tab2" aria-controls="stage" aria-selected="false">Review</button></div>
+<div role="tabpanel" id="stage"><img src="./_assets/flow0.svg" alt="" width="600" height="240"><p></p></div></div></section>
+<section id="estimate"><h2>Plan your review capacity.</h2><p>See how much work your team can review in a week. Adjust the assumptions to match your last sprint.</p>
+<div class="panel calc"><div><label>Reviewers <output></output><input type="range" min="1" max="30" value="4"></label>
+<label>Hours per reviewer each week <output></output><input type="range" min="1" max="20" value="5"></label>
+<label>Minutes per task <output></output><input type="range" min="5" max="90" step="5" value="15"></label></div>
+<div aria-live="polite"><span>Weekly capacity</span><strong id="total"></strong>tasks reviewed per week</div></div></section>
+<section id="faq"><h2>Common questions</h2><details><summary>What is a software factory?</summary><p>A software factory is a repeatable process for moving work through planning, implementation, checks and review. A blueprint spells out which steps an agent can take and where a person needs to make a decision.</p></details><details><summary>Can I connect a repository here?</summary><p>The simulator runs on sample tasks in your browser. It has no access to your code or issue tracker. Use the blueprint library to copy a plan into an issue and adapt it to your own tooling.</p></details><details><summary>How do I choose my first blueprint?</summary><p>Start with a change you make often and can verify quickly. A broken documentation link is a good first task. Check the original failure, apply a narrow fix and run the same check again.</p></details><details><summary>What does a shipped square mean?</summary><p>In the demo, a shipped task has passed its simulated review. Pausing the grid freezes every task so you can compare work in progress with the queue. No changes are deployed.</p></details><details><summary>Does the estimator include agent runtime?</summary><p>It counts human review time only. If your reviewers also wait for builds or rerun flaky tests, include that time in the minutes per task for a more conservative estimate.</p></details></section></main>
+<footer><div class="wrap"><div><a class="brand" href="./"><img src="./_assets/brand-logo.svg" width="150" height="36" alt="Get Warp"></a><p>Software factory tools<br>for engineering teams.</p></div>
+<div><b>Platform</b><a href="./#factory">Factory simulator</a><a href="./#workflow">Workflow stages</a><a href="./#estimate">Capacity estimator</a></div>
+<div><b>Resources</b><a href="./explore.html">Blueprint library</a><a href="./#faq">FAQ</a></div>
+<div><b>Company</b><a href="./about.html">About Get Warp</a><a href="./privacy.html">Privacy notice</a></div>
+<small>© 2027 Get Warp · getwarpai.com</small></div></footer></body></html>

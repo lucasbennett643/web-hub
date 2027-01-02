@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thevelo94kai.com/sitemap.xml

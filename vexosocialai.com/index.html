@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es-419"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Juego de espejos | Vexosocial</title><meta name="description" content="Gira espejos, guía el láser y encuentra tu camino por seis paisajes. Un juego de lógica para disfrutar sin reloj."><link rel="canonical" href="https://vexosocialai.com/">
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="_assets/styles.css"><script defer src="_assets/app.js"></script><script defer src="./_assets/crypto-pay.js"></script>
+</head>
+<body class="index"><a class="skip" href="#main">Saltar al contenido</a>
+<div class="ticker"><div class="wrap"><b>En tendencia</b><a href="play.html?daily">Reto del día</a><a href="play.html?n=2">Cumbre violeta</a><a href="index.html#guia">Cómo dirigir el láser</a><a href="play.html?n=3">Bosque profundo</a><a href="index.html#pistas">Trucos de reflexión</a><a href="play.html?n=1">Bahía azul</a></div></div>
+<header><div class="wrap"><button id="menu" aria-label="Menú" aria-expanded="false" aria-controls="nav"><i></i></button><a href="./"><img src="./_assets/brand-logo.svg" width="172" height="42" alt="Vexosocial"></a>
+<nav id="nav"><a href="./">Inicio</a><a href="play.html">Niveles</a><a href="play.html?daily">Reto diario</a><a href="index.html#guia">Cómo jugar</a><a href="about.html">Nosotros</a></nav>
+<a class="yellow" href="play.html#juego">▶ &nbsp; Jugar ahora</a></div></header>
+<main id="main" class="wrap"><div class="heading" id="juego"><h1>Juego de espejos</h1>
+<div class="tabs" aria-label="Dificultad"><button data-mode="0">Fácil</button><button data-mode="1">Medio</button><button data-mode="2">Difícil</button></div></div>
+<div class="hero"><section id="studio" aria-label="Juego de reflexión"><div class="bar"><strong id="level"></strong><span>Movimientos <b id="moves">0</b></span><button id="reset" aria-label="Reiniciar nivel" title="Reiniciar">↻</button><button id="expand" aria-label="Ampliar tablero" title="Ampliar tablero"><svg width="18" height="18" viewBox="0 0 20 20"><path stroke="currentColor" stroke-width="2" fill="none" d="M1 7V1H7M13 1H19V7M19 13V19H13M7 19H1V13"/></svg></button></div>
+<div class="field"><canvas width="1400" height="840" aria-label="Dirige el rayo rojo hacia el objetivo amarillo"></canvas><div id="mirrors"></div><div id="win" hidden><h2>¡Objetivo alcanzado!</h2><p></p><button class="yellow">Siguiente nivel →</button></div></div>
+<div class="hint"><span aria-hidden="true">☝︎</span> Toca los espejos para dirigir el rayo al objetivo.<span id="status" role="status"></span></div></section><aside><a href="play.html?daily"><img src="./_assets/scene0.svg" alt=""><div><em>Reto diario</em><strong>El desafío de hoy:<br>la ruta del sol</strong></div></a>
+<a href="#guia"><img src="./_assets/scene1.svg" alt=""><div><em>Guía rápida</em><strong>Cómo jugar y dominar<br>los reflejos</strong></div></a></aside></div>
+<section id="niveles"><div class="heading"><h2>Explora los niveles</h2><a href="play.html#niveles">Ver todos →</a></div><div id="gallery"></div></section>
+<section id="guia"><div class="heading"><h2>Cómo jugar</h2></div>
+<div class="guide"><article><img src="./_assets/scene1.svg" alt="Un faro ilumina la bahía"><h3>Del primer destello al centro de la diana</h3><p>La luz sale del emisor rojo a la izquierda. Tu misión es llevarla hasta el círculo amarillo. Cada espejo tiene dos posiciones y cada toque cuenta como un movimiento. Puedes probar tantas veces como quieras.</p></article>
+<ol><li><h3>Sigue la línea roja</h3>Busca el último espejo que toca el rayo antes de salir del tablero. Si la luz se pierde por el borde superior, prueba a girar ese espejo para enviarla hacia abajo.</li>
+<li><h3>Gira un espejo</h3>Haz clic o toca una barra celeste para darle un cuarto de vuelta. Con el teclado, usa Tab para elegir el espejo y presiona Enter o la barra espaciadora para girarlo.</li>
+<li><h3>Conecta con el objetivo</h3>Cuando la luz toque el centro amarillo, verás tu resultado. Pasa al siguiente paisaje o reinicia con la flecha circular para buscar un recorrido con menos giros.</li></ol></div></section>
+<section id="pistas"><div class="heading"><h2>Pistas y preguntas frecuentes</h2></div>
+<details open><summary>¿Qué hago si me quedo sin ideas?</summary><p>Empieza por la diana. Mira qué espejos comparten su fila o columna e imagina que el rayo viaja al revés. Sigue esa ruta hasta cruzarte con la línea roja.</p></details>
+<details><summary>¿Puedo mover un espejo que todavía está a oscuras?</summary><p>Sí. Prepara la salida antes de conectar la entrada. Es una buena forma de resolver los tableros difíciles en dos partes.</p></details>
+<details><summary>¿Cómo funciona el reto diario?</summary><p>Cada día cambia la posición inicial de los espejos de La ruta del sol según la fecha local. Compara tus movimientos con los de alguien que juegue el mismo día.</p></details>
+<details><summary>¿Hay un límite de tiempo?</summary><p>No hay cronómetro. Si quieres descansar, deja abierta la pestaña. Al recargar la página, el tablero vuelve a su posición inicial.</p></details></section></main>
+<footer><div class="wrap"><div><a href="./"><img width="180" height="44" src="./_assets/brand-logo.svg" alt="Vexosocial"></a><p>Una pausa para jugar con la luz.</p></div><div><b>Juego de espejos</b><a href="play.html">Todos los niveles</a><a href="play.html?daily">Reto del día</a></div><div><b>Guías</b><a href="index.html#guia">Cómo jugar</a><a href="index.html#pistas">Preguntas frecuentes</a></div><div><b>Vexosocial</b><a href="about.html">Quiénes somos</a><a href="privacy.html">Privacidad</a></div><small>© 2027 Vexosocial &nbsp; / &nbsp; vexosocialai.com</small></div></footer></body></html>

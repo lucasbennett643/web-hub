@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300">
+<path d="M66 68h348M66 148h348M66 228h348" stroke="#745bbb" stroke-dasharray="6 4"/>
+<path d="M87 71v74m-6-67 6-7 6 7m-12 60 6 7 6-7M87 151v74m-6-67 6-7 6 7m-12 60 6 7 6-7" stroke="#6946ce" stroke-width="3" fill="none"/>
+<text font-family="Georgia,serif" font-size="76" fill="#402983"><tspan x="116" y="148">Line</tspan><tspan x="116" y="228">height</tspan></text></svg>
